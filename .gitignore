@@ -1,0 +1,13 @@
+# data and generated output are not shared
+data/raw/
+portfolio/pnl/
+portfolio/output/
+*.csv
+*.png
+# secrets
+.env
+*.pem
+# clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

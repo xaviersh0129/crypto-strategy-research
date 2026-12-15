@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+numba
+optuna
+matplotlib
+seaborn
+plotly
+aiohttp
+certifi
